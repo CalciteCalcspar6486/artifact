@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-29",
+  "cover": "65faf7822d3ce46f7354",
+  "items": [
+    {
+      "id": "65faf7822d3ce46f7354",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_034.jpg",
+      "title": "Ryzom environmental concept art 034",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Ryzom_environmental_concept_art_034.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "bdc348101aa711638b68",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/2000.1",
+      "title": "Dragon and Orchard",
+      "author": "Arthur Wesley Dow",
+      "image": "https://openaccess-cdn.clevelandart.org/2000.1/2000.1_web.jpg",
+      "width": 691,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "49062dbd87f81aa95a6f",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_26.jpg",
+      "title": "Ryzom flora concept art 26",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Ryzom_flora_concept_art_26.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "0589d088c359342b069c",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02795",
+      "title": "Sonic the Hedgehog 2 \"Ethereal Skies\"",
+      "image": "https://ocremix.org/files/images/games/gen/3/sonic-the-hedgehog-2-gen-title-80977.png",
+      "author": "Pumpkin King"
+    },
+    {
+      "id": "e7738bda97fe313c3e01",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02803",
+      "title": "Chrono Trigger \"Oh, Traveller from an Arcane Land\"",
+      "image": "https://ocremix.org/files/images/games/snes/6/chrono-trigger-snes-title-77585.png",
+      "author": "Jabzizi"
+    },
+    {
+      "id": "978e14d7a51433640805",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR05094",
+      "title": "Hades \"Breath of the Reaper\"",
+      "image": "https://ocremix.org/files/images/games/win/4/hades-win-title-81420.png",
+      "author": "prophetik music"
+    },
+    {
+      "id": "7fd874d57b8e67da1d8f",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR05093",
+      "title": "Lufia II: Rise of the Sinistrals \"A Journey's Promise\"",
+      "image": "https://ocremix.org/files/images/games/snes/7/lufia-ii-rise-of-the-sinistrals-snes-title-58048.png",
+      "author": "Cyril the Wolf"
+    }
+  ]
+}
