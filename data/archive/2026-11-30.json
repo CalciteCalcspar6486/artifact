@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-30",
+  "cover": "0e9687a170189a422871",
+  "items": [
+    {
+      "id": "ea421c50d11e215712ff",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_026.jpg",
+      "title": "Ryzom environmental concept art 026",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Ryzom_environmental_concept_art_026.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "0e9687a170189a422871",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/2022.51",
+      "title": "Pastoral Landscape with Ruins and a Ford",
+      "author": "Gerhardt Janssen",
+      "image": "https://openaccess-cdn.clevelandart.org/2022.51/2022.51_web.jpg",
+      "width": 900,
+      "height": 629,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "7bdc17a9c6ae8d6ffbc4",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_32.jpg",
+      "title": "Ryzom flora concept art 32",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Ryzom_flora_concept_art_32.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "8b61475a872a580c2811",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1954.668",
+      "title": "Ruins of an Abbey",
+      "author": "Charles Norris",
+      "image": "https://openaccess-cdn.clevelandart.org/1954.668/1954.668_web.jpg",
+      "width": 970,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "731061426bc35bab732b",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/2022.93",
+      "title": "A View of the Ruins of the Baths of Caracalla",
+      "author": "Giovanni Battista Lusieri",
+      "image": "https://openaccess-cdn.clevelandart.org/2022.93/2022.93_web.jpg",
+      "width": 900,
+      "height": 706,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "62464af39af14b8351cc",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02771",
+      "title": "The Elder Scrolls IV: Oblivion \"The Wandering Hero\"",
+      "image": "https://ocremix.org/files/images/games/win/3/elder-scrolls-iv-oblivion-win-title-77037.jpg",
+      "author": "Argle"
+    },
+    {
+      "id": "cb85db4ac45825706eff",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02772",
+      "title": "Super Mario World \"Bowser's Castle\"",
+      "image": "https://ocremix.org/files/images/games/snes/8/super-mario-world-snes-title-80982.png",
+      "author": "Critical Hit"
+    },
+    {
+      "id": "f2be72442d46d4cdc444",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02773",
+      "title": "Gunstar Heroes \"Challenge Accepted!\"",
+      "image": "https://ocremix.org/files/images/games/gen/8/gunstar-heroes-gen-title-1660.gif",
+      "author": "timaeus222"
+    },
+    {
+      "id": "29e76d6ac504713e8847",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02770",
+      "title": "Castlevania II: Simon's Quest \"Tears of Blood\"",
+      "image": "https://ocremix.org/files/images/games/nes/9/castlevania-ii-simons-quest-nes-title-81049.png",
+      "author": "Joshua Morse"
+    }
+  ]
+}
