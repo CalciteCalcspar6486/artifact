@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-01",
+  "cover": "98e43991cec8b746c2f7",
+  "items": [
+    {
+      "id": "e2af97d23552c7d8cbdb",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_032.jpg",
+      "title": "Ryzom environmental concept art 032",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Ryzom_environmental_concept_art_032.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "98e43991cec8b746c2f7",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/2012.35",
+      "title": "Waterfall between Chiavenna and Mount Splügen",
+      "author": "Francis Towne",
+      "image": "https://openaccess-cdn.clevelandart.org/2012.35/2012.35_web.jpg",
+      "width": 900,
+      "height": 692,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "7eede2f73990cb61a1ca",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_31.jpg",
+      "title": "Ryzom flora concept art 31",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ryzom_flora_concept_art_31.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "20c3c8bb2a2a545f64a7",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1930.188",
+      "title": "Landscape with Ferry Boat, Geese and Full Moon",
+      "author": "Totoya Hokkei",
+      "image": "https://openaccess-cdn.clevelandart.org/1930.188/1930.188_web.jpg",
+      "width": 900,
+      "height": 339,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "2ece8e96b489993d0970",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1964.361",
+      "title": "Gray and Silver:  A Nocturne",
+      "author": "Walter Greaves",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.361/1964.361_web.jpg",
+      "width": 1077,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "eea02e12f57158c1ff80",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1992.73",
+      "title": "Tsukudajima from  Eitai Bridge, from the series One Hundred Views of Famous Places in Edo",
+      "author": "Utagawa Hiroshige",
+      "image": "https://openaccess-cdn.clevelandart.org/1992.73/1992.73_web.jpg",
+      "width": 612,
+      "height": 900,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "76ced97c0cb462b563ed",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02737",
+      "title": "Final Fantasy X \"The Dreamer Departs\"",
+      "image": "https://ocremix.org/files/images/games/ps2/5/final-fantasy-x-ps2-title-81124.png",
+      "author": "Magellanic"
+    },
+    {
+      "id": "1f55fd584caa359016dc",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02738",
+      "title": "Gunstar Heroes \"Lightning Chaser\"",
+      "image": "https://ocremix.org/files/images/games/gen/8/gunstar-heroes-gen-title-1660.gif",
+      "author": "CJthemusicdude"
+    },
+    {
+      "id": "09d277ba0e930774c48d",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02735",
+      "title": "Mega Man 9 \"Sweet Wet Nectar\"",
+      "image": "https://ocremix.org/files/images/games/wii/1/mega-man-9-wii-title-58307.gif",
+      "author": "Brandon Strader, Lemonectric, Rexy"
+    },
+    {
+      "id": "0230439dfb6a75724489",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02739",
+      "title": "Gunstar Heroes \"Pursued by the Subordinate of Ignorant Sin\"",
+      "image": "https://ocremix.org/files/images/games/gen/8/gunstar-heroes-gen-title-1660.gif",
+      "author": "Mikeaudio"
+    }
+  ]
+}
