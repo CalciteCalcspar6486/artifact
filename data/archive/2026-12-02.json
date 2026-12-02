@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-02",
+  "cover": "3a6b2b8cbadc177ee46d",
+  "items": [
+    {
+      "id": "a02a71f75d4ea6010bd6",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_037.jpg",
+      "title": "Ryzom environmental concept art 037",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Ryzom_environmental_concept_art_037.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "3a6b2b8cbadc177ee46d",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1966.124",
+      "title": "Costumed Dancers Performing in a Garden Tavern",
+      "author": "Gabriel de Saint-Aubin",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.124/1966.124_web.jpg",
+      "width": 1263,
+      "height": 802,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "2a8d9cbe628e741ce36b",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_22.jpg",
+      "title": "Ryzom flora concept art 22",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Ryzom_flora_concept_art_22.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "6a26160f36a5cebb89dc",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1963.262",
+      "title": "Landscape",
+      "author": "Sōami",
+      "image": "https://openaccess-cdn.clevelandart.org/1963.262/1963.262_web.jpg",
+      "width": 764,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "ef9771cb4c0da5b39520",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1985.250",
+      "title": "Mountain View and Blue Water",
+      "author": "Tanomura Chikuden",
+      "image": "https://openaccess-cdn.clevelandart.org/1985.250/1985.250_web.jpg",
+      "width": 250,
+      "height": 900,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "2831fcb856ddc82cb9b1",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1994.197",
+      "title": "The Garden Court",
+      "author": "Edward Burne-Jones",
+      "image": "https://openaccess-cdn.clevelandart.org/1994.197/1994.197_web.jpg",
+      "width": 1263,
+      "height": 689,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "45557e19a4a174ba7470",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02703",
+      "title": "Half-Life 2 \"Fearful Minds\"",
+      "image": "https://ocremix.org/files/images/games/win/7/half-life-2-win-title-77255.jpg",
+      "author": "Redg"
+    },
+    {
+      "id": "3cf787fec56f6b1eec5f",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02708",
+      "title": "Metroid \"Kraidzy Dance\"",
+      "image": "https://ocremix.org/files/images/games/nes/3/metroid-nes-title-81323.png",
+      "author": "Dirty Delay"
+    },
+    {
+      "id": "705879066e461fd0078a",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02707",
+      "title": "Donkey Kong Country 3: Dixie Kong's Double Trouble! \"Can't Boss Us Around (Robot Anarchists from Hell Mix)\"",
+      "image": "https://ocremix.org/files/images/games/snes/0/donkey-kong-country-3-dixie-kongs-double-trouble-snes-title-58047.jpg",
+      "author": "Flexstyle, HoboKa"
+    },
+    {
+      "id": "e6784edb4044791959b6",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02706",
+      "title": "Pokémon Mystery Dungeon: Red Rescue Team \"Dreams of Heroism\"",
+      "image": "https://ocremix.org/files/images/games/gba/0/pokemon-mystery-dungeon-red-rescue-team-gba-title-26628.png",
+      "author": "TGH"
+    }
+  ]
+}
