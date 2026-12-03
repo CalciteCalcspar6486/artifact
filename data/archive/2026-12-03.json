@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-03",
+  "cover": "1be28197959bcfc17168",
+  "items": [
+    {
+      "id": "56cc2c0dbf122cfb4297",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_028.jpg",
+      "title": "Ryzom environmental concept art 028",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Ryzom_environmental_concept_art_028.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "1be28197959bcfc17168",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1924.195",
+      "title": "Early Morning After a Storm at Sea",
+      "author": "Winslow Homer",
+      "image": "https://openaccess-cdn.clevelandart.org/1924.195/1924.195_web.jpg",
+      "width": 1263,
+      "height": 762,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "768f910962f116c56eb4",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_30.jpg",
+      "title": "Ryzom flora concept art 30",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ryzom_flora_concept_art_30.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "39f725c6aa9a4d6b5368",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/2026.37",
+      "title": "Still Life",
+      "author": "María Blanchard",
+      "image": "https://openaccess-cdn.clevelandart.org/2026.37/2026.37_web.jpg",
+      "width": 688,
+      "height": 900,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "671d6d788261e386aec2",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1924.47",
+      "title": "The Storm",
+      "author": "James McNeill Whistler",
+      "image": "https://openaccess-cdn.clevelandart.org/1924.47/1924.47_web.jpg",
+      "width": 1263,
+      "height": 704,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "743db881d6dd4d69072d",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1950.72",
+      "title": "Equestrian Portrait of the Emperor Maximilian",
+      "author": "Hans Burgkmair",
+      "image": "https://openaccess-cdn.clevelandart.org/1950.72/1950.72_web.jpg",
+      "width": 631,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "f88cd7393567d39ce072",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02671",
+      "title": "Super Metroid \"Depths of Maridia\"",
+      "image": "https://ocremix.org/files/images/games/snes/4/super-metroid-snes-title-80976.png",
+      "author": "CrimzonWolf777"
+    },
+    {
+      "id": "7cc31fadfadde63f8ee0",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02675",
+      "title": "Perfection. \"Free Fall\"",
+      "image": "https://ocremix.org/files/images/games/win/6/perfection-win-cover-front-77622.jpg",
+      "author": "Omni-Psyence, TeraCMusic"
+    },
+    {
+      "id": "98eee4f1783170cc4412",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02674",
+      "title": "Batman \"Flugel Rock\"",
+      "image": "https://ocremix.org/files/images/games/gen/0/batman-gen-title-29004.gif",
+      "author": "Thunder Thouin"
+    },
+    {
+      "id": "357a934ffdaada5413c4",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02672",
+      "title": "Pilotwings \"You Don't Talk About Flight Club\"",
+      "image": "https://ocremix.org/files/images/games/snes/0/pilotwings-snes-title-32879.gif",
+      "author": "halc"
+    }
+  ]
+}
