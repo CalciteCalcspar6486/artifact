@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-04",
+  "cover": "349777a9f0b3b7ca90ca",
+  "items": [
+    {
+      "id": "13513528eaeaa414293b",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_040.jpg",
+      "title": "Ryzom environmental concept art 040",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ryzom_environmental_concept_art_040.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "349777a9f0b3b7ca90ca",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1967.21",
+      "title": "Seascape",
+      "author": "Henry Ward Ranger",
+      "image": "https://openaccess-cdn.clevelandart.org/1967.21/1967.21_web.jpg",
+      "width": 1235,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "fe8d7bfd48c0063be15d",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_3.jpg",
+      "title": "Ryzom flora concept art 3",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Ryzom_flora_concept_art_3.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "7d0cab6448a3a2c68754",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02640",
+      "title": "Yume Nikki \"Now You're All Alone\"",
+      "image": "https://ocremix.org/files/images/games/win/6/yume-nikki-win-title-77923.png",
+      "author": "ad.mixx"
+    },
+    {
+      "id": "e5d3f7b1ed4fa1e8e7a5",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02643",
+      "title": "Kirby Super Star \"Blowing Bubbles in Space\"",
+      "image": "https://ocremix.org/files/images/games/snes/9/kirby-super-star-snes-title-77272.png",
+      "author": "halc"
+    },
+    {
+      "id": "620804b853869d08edb2",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02641",
+      "title": "Shenmue \"Tomato Tomahtoh\"",
+      "image": "https://ocremix.org/files/images/games/dc/8/shenmue-dc-title-78033.png",
+      "author": "Dale North"
+    },
+    {
+      "id": "0da2bccf6b53e4e4f380",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02639",
+      "title": "Donkey Kong Country 3 \"Cranky's Mojo\"",
+      "image": "https://ocremix.org/files/images/games/gba/3/donkey-kong-country-3-gba-title-77128.png",
+      "author": "Peach"
+    }
+  ]
+}
