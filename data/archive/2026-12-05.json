@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-05",
+  "cover": "65bb60724db8dcc5ca01",
+  "items": [
+    {
+      "id": "ffcdb0e059ec69d763cf",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_038.jpg",
+      "title": "Ryzom environmental concept art 038",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ryzom_environmental_concept_art_038.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "78be2ffd7e51b8f57f94",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_34.jpg",
+      "title": "Ryzom flora concept art 34",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ryzom_flora_concept_art_34.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "b6b1df841d0e7c3e503b",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1956.718",
+      "title": "Claire Campbell",
+      "author": "Édouard Manet",
+      "image": "https://openaccess-cdn.clevelandart.org/1956.718/1956.718_web.jpg",
+      "width": 741,
+      "height": 900,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "f7a60de4b49c3c60740a",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1958.46",
+      "title": "Vase of Flowers",
+      "author": "Odilon Redon",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.46/1958.46_web.jpg",
+      "width": 566,
+      "height": 900,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "f5d26d67c843c3e16425",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1978.54",
+      "title": "François Tronchin",
+      "author": "Jean-Etienne Liotard",
+      "image": "https://openaccess-cdn.clevelandart.org/1978.54/1978.54_web.jpg",
+      "width": 1076,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "65bb60724db8dcc5ca01",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1926.1976",
+      "title": "Violette Heymann",
+      "author": "Odilon Redon",
+      "image": "https://openaccess-cdn.clevelandart.org/1926.1976/1926.1976_web.jpg",
+      "width": 900,
+      "height": 705,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "01a4d1f49497668df893",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02612",
+      "title": "Donkey Kong Country 3 \"Footloose Falls\"",
+      "image": "https://ocremix.org/files/images/games/gba/3/donkey-kong-country-3-gba-title-77128.png",
+      "author": "Emunator"
+    },
+    {
+      "id": "bdbcbeb3744e971b12a5",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02613",
+      "title": "Mega Man 5 \"Derailed at Wily Temple\"",
+      "image": "https://ocremix.org/files/images/games/nes/6/mega-man-5-nes-title-74082.png",
+      "author": "Pete Lepley"
+    },
+    {
+      "id": "1040e5a5246f029066d6",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02609",
+      "title": "Street Fighter II: The World Warrior \"Shoto Spirits\"",
+      "image": "https://ocremix.org/files/images/games/arc/4/street-fighter-ii-the-world-warrior-arc-title-80073.png",
+      "author": "Brothersynthe, The Duke, Trenthian"
+    },
+    {
+      "id": "7c1b5916a39b38daaf77",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02608",
+      "title": "The Legend of Zelda: Link's Awakening \"Dreams of Home\"",
+      "image": "https://ocremix.org/files/images/games/gb/8/legend-of-zelda-links-awakening-gb-title-81127.png",
+      "author": "aivi, Chris ~ Amaterasu"
+    }
+  ]
+}
