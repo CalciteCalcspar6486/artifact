@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-06",
+  "cover": "ad5dbbe6981362727640",
+  "items": [
+    {
+      "id": "ad5dbbe6981362727640",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_035.jpg",
+      "title": "Ryzom environmental concept art 035",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Ryzom_environmental_concept_art_035.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "435ee01f5ad27a9ed32a",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1941.26",
+      "title": "The Prisons",
+      "author": "Giovanni Battista Piranesi",
+      "image": "https://openaccess-cdn.clevelandart.org/1941.26/1941.26_web.jpg",
+      "width": 704,
+      "height": 900,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "b66e9659cf0e3ce73b53",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_33.jpg",
+      "title": "Ryzom flora concept art 33",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Ryzom_flora_concept_art_33.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "34f5e5a66f6f02104764",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02583",
+      "title": "Sonic the Hedgehog 3 \"Marblelous Garden\"",
+      "image": "https://ocremix.org/files/images/games/gen/4/sonic-the-hedgehog-3-gen-title-80967.png",
+      "author": "Leandro Abreu"
+    },
+    {
+      "id": "48baabdeb11e4e0d209b",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02581",
+      "title": "The King of Fighters XIII \"One-Hit KO (Bye Esaka Mix)\"",
+      "image": "https://ocremix.org/files/images/games/xb360/3/king-of-fighters-xiii-xb360-title-77239.jpg",
+      "author": "WillRock"
+    },
+    {
+      "id": "cabcba498a7523801a1a",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02580",
+      "title": "Persona 4 Arena \"Little Arena\"",
+      "image": "https://ocremix.org/files/images/games/xb360/4/persona-4-arena-xb360-title-77238.jpg",
+      "author": "DarkeSword"
+    },
+    {
+      "id": "5666762c2e3bdebef812",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02579",
+      "title": "Super Smash Bros. \"Polygons Are Inaccurate\"",
+      "image": "https://ocremix.org/files/images/games/n64/9/super-smash-bros-n64-title-31575.gif",
+      "author": "Mikeaudio"
+    }
+  ]
+}
