@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-07",
+  "cover": "a10498159dc6c42a8d07",
+  "items": [
+    {
+      "id": "ff6f36f15aa44a09db7e",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_036.jpg",
+      "title": "Ryzom environmental concept art 036",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Ryzom_environmental_concept_art_036.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "a10498159dc6c42a8d07",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/2019.76",
+      "title": "Feige Waterfall (Feigefossen), Lysterfjord, Norway",
+      "author": "Johan Christian Clausen Dahl",
+      "image": "https://openaccess-cdn.clevelandart.org/2019.76/2019.76_web.jpg",
+      "width": 900,
+      "height": 652,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "eff664dedc5a36133242",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_39.jpg",
+      "title": "Ryzom flora concept art 39",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Ryzom_flora_concept_art_39.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "7376bb795deebbda3374",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1916.944",
+      "title": "Abalone Divers off the Coast of Ise, from an Untitled Landscape Series",
+      "author": "Utagawa Kunisada, Yamaguchiya Tobei",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.944/1916.944_web.jpg",
+      "width": 900,
+      "height": 610,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "121875373c69a3fbda1a",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1922.457",
+      "title": "Nocturne",
+      "author": "James McNeill Whistler",
+      "image": "https://openaccess-cdn.clevelandart.org/1922.457/1922.457_web.jpg",
+      "width": 1258,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "75e020bed477d69d37cd",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1916.1142",
+      "title": "The Minister Toru Daijin Standing by a Lake Beneath a Crescent Moon, from the series A True Mirror of Chinese and Japanese Poetry",
+      "author": "Katsushika Hokusai",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1142/1916.1142_web.jpg",
+      "width": 415,
+      "height": 900,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "9b2ecf6ddb6b91f720dd",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02550",
+      "title": "Donkey Kong Country 3 \"Corn-fed Kong\"",
+      "image": "https://ocremix.org/files/images/games/gba/3/donkey-kong-country-3-gba-title-77128.png",
+      "author": "Diggi Dis, Diodes, zykO"
+    },
+    {
+      "id": "f41e99157c1e86bb4a2b",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02549",
+      "title": "Donkey Kong Country 3: Dixie Kong's Double Trouble! \"Intoxica\"",
+      "image": "https://ocremix.org/files/images/games/snes/0/donkey-kong-country-3-dixie-kongs-double-trouble-snes-title-58047.jpg",
+      "author": "Radiowar"
+    },
+    {
+      "id": "bed007ddbcf28c23f6b2",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02547",
+      "title": "Donkey Kong Country 3: Dixie Kong's Double Trouble! \"Blast Beatdown\"",
+      "image": "https://ocremix.org/files/images/games/snes/0/donkey-kong-country-3-dixie-kongs-double-trouble-snes-title-58047.jpg",
+      "author": "tefnek, zircon"
+    },
+    {
+      "id": "3eae4d77d1d096e0b46e",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02546",
+      "title": "Donkey Kong Country 3 \"The Paper Chase\"",
+      "image": "https://ocremix.org/files/images/games/gba/3/donkey-kong-country-3-gba-title-77128.png",
+      "author": "Diggi Dis"
+    }
+  ]
+}
