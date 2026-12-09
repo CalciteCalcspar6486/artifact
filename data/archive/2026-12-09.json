@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-09",
+  "cover": "783185e0f99e0fcadf71",
+  "items": [
+    {
+      "id": "e0cb361803f55937b542",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_045.jpg",
+      "title": "Ryzom environmental concept art 045",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Ryzom_environmental_concept_art_045.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "783185e0f99e0fcadf71",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/2026.34",
+      "title": "The Storm",
+      "author": "August Delâtre",
+      "image": "https://openaccess-cdn.clevelandart.org/2026.34/2026.34_web.jpg",
+      "width": 900,
+      "height": 680,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "1866da5d83b1e9b6089e",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_27.jpg",
+      "title": "Ryzom flora concept art 27",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Ryzom_flora_concept_art_27.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "95a7acdcc60fadb3b970",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1952.296",
+      "title": "The Submersion of Pharaoh's Army in the Red Sea",
+      "author": "Titian, Domenico dalle Greche",
+      "image": "https://openaccess-cdn.clevelandart.org/1952.296/1952.296_web.jpg",
+      "width": 900,
+      "height": 512,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "0946c9a3141967b6b75d",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1949.565",
+      "title": "View of Venice",
+      "author": "Jacopo de' Barbari, Anton Kolb",
+      "image": "https://openaccess-cdn.clevelandart.org/1949.565/1949.565_web.jpg",
+      "width": 900,
+      "height": 433,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "44938711bfd64bab6c51",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1959.99.14",
+      "title": "The Flight into Egypt",
+      "author": "Albrecht Dürer",
+      "image": "https://openaccess-cdn.clevelandart.org/1959.99.14/1959.99.14_web.jpg",
+      "width": 642,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "d5673f9fa661931f976c",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02481",
+      "title": "The Legend of Zelda: Majora's Mask \"Shikashi's Dream\"",
+      "image": "https://ocremix.org/files/images/games/n64/0/legend-of-zelda-majoras-mask-n64-title-81336.png",
+      "author": "anterroir"
+    },
+    {
+      "id": "79cb9a4825863cbeb660",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02482",
+      "title": "Final Fantasy VI \"Ruffneck Terra\"",
+      "image": "https://ocremix.org/files/images/games/snes/6/final-fantasy-vi-snes-title-77586.png",
+      "author": "halc"
+    },
+    {
+      "id": "54e3e02ef2bd7790632c",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02479",
+      "title": "Wild Arms \"The Ultimate Sacrifice\"",
+      "image": "https://ocremix.org/files/images/games/ps1/0/wild-arms-ps1-title-77029.jpg",
+      "author": "Diodes"
+    },
+    {
+      "id": "faa9759b2d96ed113ee8",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR05095",
+      "title": "The Legend of Zelda: Ocarina of Time \"Close Encounters of the Royal Kind\"",
+      "image": "https://ocremix.org/files/images/games/n64/7/legend-of-zelda-ocarina-of-time-n64-title-81067.png",
+      "author": "Peach"
+    }
+  ]
+}
