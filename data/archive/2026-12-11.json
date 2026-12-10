@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-11",
+  "cover": "18a55f35f6a33b84f0d0",
+  "items": [
+    {
+      "id": "18a55f35f6a33b84f0d0",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_047.jpg",
+      "title": "Ryzom environmental concept art 047",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ryzom_environmental_concept_art_047.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "bb5a595959dc27446463",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_40.jpg",
+      "title": "Ryzom flora concept art 40",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ryzom_flora_concept_art_40.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "b776f9300a70750115ae",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1926.25",
+      "title": "Orpheus",
+      "author": "Odilon Redon",
+      "image": "https://openaccess-cdn.clevelandart.org/1926.25/1926.25_web.jpg",
+      "width": 744,
+      "height": 900,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "298cdd2d7309261f0655",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1916.1043",
+      "title": "Dancers",
+      "author": "Edgar Degas",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1043/1916.1043_web.jpg",
+      "width": 671,
+      "height": 900,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "7d0cbfee76519c52023c",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02419",
+      "title": "Wild Arms \"Premonitions\"",
+      "image": "https://ocremix.org/files/images/games/ps1/0/wild-arms-ps1-title-77029.jpg",
+      "author": "Avaris"
+    },
+    {
+      "id": "9de66b7a1f1f17c43a2b",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02420",
+      "title": "The Sims 3 \"Musicolours\"",
+      "image": "https://ocremix.org/files/images/games/win/8/sims-3-win-title-78368.png",
+      "author": "Guifrog"
+    },
+    {
+      "id": "11ce7a5e9a2805236d2d",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02417",
+      "title": "Mega Man 2 \"Laser Quick\"",
+      "image": "https://ocremix.org/files/images/games/nes/2/mega-man-2-nes-title-635.gif",
+      "author": "TGH"
+    },
+    {
+      "id": "73c2428fbd382235df27",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02416",
+      "title": "Final Fantasy X \"Battle in the Far North\"",
+      "image": "https://ocremix.org/files/images/games/ps2/5/final-fantasy-x-ps2-title-81124.png",
+      "author": "The Griever"
+    }
+  ]
+}
