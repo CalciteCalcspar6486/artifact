@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-12",
+  "cover": "9de6a053433e7e1b335a",
+  "items": [
+    {
+      "id": "9de6a053433e7e1b335a",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_046.jpg",
+      "title": "Ryzom environmental concept art 046",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ryzom_environmental_concept_art_046.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "794ff0aed993d17c52d6",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_4.jpg",
+      "title": "Ryzom flora concept art 4",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ryzom_flora_concept_art_4.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "bcf93fbd558765a11670",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02387",
+      "title": "Ufouria: The Saga \"Above the Clouds\"",
+      "image": "https://ocremix.org/files/images/games/nes/4/ufouria-the-saga-nes-title-58330.jpg",
+      "author": "Drakken"
+    },
+    {
+      "id": "284c093a360fe49c2f83",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02389",
+      "title": "Chrono Trigger \"Lucid States\"",
+      "image": "https://ocremix.org/files/images/games/snes/6/chrono-trigger-snes-title-77585.png",
+      "author": "ambient, DragonAvenger"
+    },
+    {
+      "id": "cc3002aea900329785f4",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02383",
+      "title": "Street Fighter II: The World Warrior \"Coconut Milk\"",
+      "image": "https://ocremix.org/files/images/games/arc/4/street-fighter-ii-the-world-warrior-arc-title-80073.png",
+      "author": "Joshua Morse, posu yan, Stacy Morse"
+    },
+    {
+      "id": "559c1a834a91b7a24627",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02390",
+      "title": "Final Fantasy VII \"Sephiroth's Deliverance\"",
+      "image": "https://ocremix.org/files/images/games/ps1/7/final-fantasy-vii-ps1-title-80986.png",
+      "author": "Skummel Maske"
+    }
+  ]
+}
