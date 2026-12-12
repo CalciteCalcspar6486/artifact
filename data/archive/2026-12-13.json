@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-13",
+  "cover": "c6ebcb3291f1558bf3f9",
+  "items": [
+    {
+      "id": "9fc101d30b94215b3d52",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_039.jpg",
+      "title": "Ryzom environmental concept art 039",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Ryzom_environmental_concept_art_039.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "dc44add61924029bc942",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1977.30",
+      "title": "Gazing at a Waterfall",
+      "author": "Sōami",
+      "image": "https://openaccess-cdn.clevelandart.org/1977.30/1977.30_web.jpg",
+      "width": 931,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "5906a71cde5f9e8cbdb0",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_36.jpg",
+      "title": "Ryzom flora concept art 36",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ryzom_flora_concept_art_36.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "eac0156747c3d96519cd",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1922.461",
+      "title": "Nocturne:  Palaces",
+      "author": "James McNeill Whistler",
+      "image": "https://openaccess-cdn.clevelandart.org/1922.461/1922.461_web.jpg",
+      "width": 608,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "8bfcaf635f7f9a8e919c",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1942.766",
+      "title": "Nocturne:  Palaces",
+      "author": "James McNeill Whistler",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.766/1942.766_web.jpg",
+      "width": 610,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "c6ebcb3291f1558bf3f9",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/2022.95",
+      "title": "Quais de Seine en nocturne",
+      "author": "Armand Point",
+      "image": "https://openaccess-cdn.clevelandart.org/2022.95/2022.95_web.jpg",
+      "width": 900,
+      "height": 635,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "d46091f7d138c8361c1d",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02361",
+      "title": "Pokémon Blue Version \"Blue Haze\"",
+      "image": "https://ocremix.org/files/images/games/gb/6/pokemon-blue-version-gb-title-77888.jpg",
+      "author": "Rozovian, WillRock"
+    },
+    {
+      "id": "50379506acf9df6e3bec",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02360",
+      "title": "DuckTales \"Ebbed Tides and Webbed Feet\"",
+      "image": "https://ocremix.org/files/images/games/nes/0/ducktales-nes-title-80835.png",
+      "author": "Doc Nano, Evory"
+    },
+    {
+      "id": "7bb8dbef4f37e726026e",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR05098",
+      "title": "Carrier Air Wing \"Air Wings of Liberty\"",
+      "image": "https://ocremix.org/files/images/games/arc/9/carrier-airwing-arc-title-81406.png",
+      "author": "jnWake"
+    },
+    {
+      "id": "4d3e97724d593693416a",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR05097",
+      "title": "Metroid Prime 4: Beyond \"Innerbloom\"",
+      "image": "https://ocremix.org/files/images/games/swch2/2/metroid-prime-4-beyond-swch2-title-81473.png",
+      "author": "Emunator, Gamer of the Winds, Juxtra, Shea's Violin, ZackParrish, Pete Lepley"
+    }
+  ]
+}
