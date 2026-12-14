@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-15",
+  "cover": "79949d4fa00f441be642",
+  "items": [
+    {
+      "id": "0182c7350ba5f3f7327f",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_041.jpg",
+      "title": "Ryzom environmental concept art 041",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ryzom_environmental_concept_art_041.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "cb45259c5e0e54a22f18",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_43.jpg",
+      "title": "Ryzom flora concept art 43",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Ryzom_flora_concept_art_43.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "79949d4fa00f441be642",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1952.271",
+      "title": "Landscape with Saint Jerome and Two Lions",
+      "author": "Domenico Campagnola",
+      "image": "https://openaccess-cdn.clevelandart.org/1952.271/1952.271_web.jpg",
+      "width": 1263,
+      "height": 871,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "5675ccdfbe04919fd598",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1971.60",
+      "title": "St. George and the Dragon",
+      "author": "Wolfgang Huber",
+      "image": "https://openaccess-cdn.clevelandart.org/1971.60/1971.60_web.jpg",
+      "width": 665,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "47734eb785ef695388ae",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1963.1",
+      "title": "Little Dance",
+      "author": "Kurt Schwitters",
+      "image": "https://openaccess-cdn.clevelandart.org/1963.1/1963.1_web.jpg",
+      "width": 671,
+      "height": 900,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "fe8423ef9fc9af6a12c3",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1935.117",
+      "title": "The Power of Women: Samson and Delilah",
+      "author": "Lucas van Leyden",
+      "image": "https://openaccess-cdn.clevelandart.org/1935.117/1935.117_web.jpg",
+      "width": 635,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "0459088a3e1778c7da81",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02299",
+      "title": "One Must Fall 2097 \"One Must Rise 2011\"",
+      "image": "https://ocremix.org/files/images/games/dos/7/one-must-fall-2097-dos-title-73630.jpg",
+      "author": "DigiE"
+    },
+    {
+      "id": "8894e6c3656c650f9496",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02297",
+      "title": "Sonic the Hedgehog \"Fifty Rings to Ride\"",
+      "image": "https://ocremix.org/files/images/games/gen/2/sonic-the-hedgehog-gen-title-81229.png",
+      "author": "Joshua Morse"
+    },
+    {
+      "id": "ce12927544cce0d17a2b",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02278",
+      "title": "Metroid \"Suite for Violin and Piano\"",
+      "image": "https://ocremix.org/files/images/games/nes/3/metroid-nes-title-81323.png",
+      "author": "Gabe Terracciano, Shnabubula"
+    },
+    {
+      "id": "9ace8e8782d6eec84e68",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR05096",
+      "title": "Greatest Driver \"Right on the Edge\"",
+      "image": "https://ocremix.org/files/images/games/msx/3/greatest-driver-msx-title-81436.png",
+      "author": "Jorito, Blake Inc., Cyril the Wolf, Juan Medrano, Sirenstar"
+    }
+  ]
+}
