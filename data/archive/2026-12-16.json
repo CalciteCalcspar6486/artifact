@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-16",
+  "cover": "40f733bb34f40f0bd60c",
+  "items": [
+    {
+      "id": "40f733bb34f40f0bd60c",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_048.jpg",
+      "title": "Ryzom environmental concept art 048",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ryzom_environmental_concept_art_048.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "b60ed02283062fe42055",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_38.jpg",
+      "title": "Ryzom flora concept art 38",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Ryzom_flora_concept_art_38.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "522a70b62ce4fa622972",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02269",
+      "title": "Sonic the Hedgehog \"Shifting Islands\"",
+      "image": "https://ocremix.org/files/images/games/gen/2/sonic-the-hedgehog-gen-title-81229.png",
+      "author": "halc, Miearth, PROTO·DOME"
+    },
+    {
+      "id": "d3db219ad409a3d08db7",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02267",
+      "title": "Pokémon Gold Version \"Slowpoke Shuffle\"",
+      "image": "https://ocremix.org/files/images/games/gbc/1/pokemon-gold-version-gbc-title-73627.png",
+      "author": "WillRock"
+    },
+    {
+      "id": "3980e8781a658a2fef9f",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02266",
+      "title": "The Legend of Zelda: Link's Awakening \"Lucidic\"",
+      "image": "https://ocremix.org/files/images/games/gb/8/legend-of-zelda-links-awakening-gb-title-81127.png",
+      "author": "Ben Briggs"
+    },
+    {
+      "id": "8bd47f98f4c25879e416",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02270",
+      "title": "The Legend of Zelda: Ocarina of Time \"Dark Shores of Hyrule\"",
+      "image": "https://ocremix.org/files/images/games/n64/7/legend-of-zelda-ocarina-of-time-n64-title-81067.png",
+      "author": "Jonah-B"
+    }
+  ]
+}
