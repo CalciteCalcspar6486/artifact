@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-17",
+  "cover": "7c493f2a99ebdd66e4ce",
+  "items": [
+    {
+      "id": "a6cb65ee87386ddcdc9b",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_053.jpg",
+      "title": "Ryzom environmental concept art 053",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Ryzom_environmental_concept_art_053.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "d7d7c51b8da2c98a2bcd",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_37.jpg",
+      "title": "Ryzom flora concept art 37",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ryzom_flora_concept_art_37.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "4bd7fe54c5393bd695e2",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1958.27",
+      "title": "Before the Race",
+      "author": "Edgar Degas",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.27/1958.27_web.jpg",
+      "width": 1035,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "d591a9a42c64215431df",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1988.93",
+      "title": "Ludovic Lepic Holding His Dog",
+      "author": "Edgar Degas",
+      "image": "https://openaccess-cdn.clevelandart.org/1988.93/1988.93_web.jpg",
+      "width": 570,
+      "height": 900,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "7c493f2a99ebdd66e4ce",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1920.379",
+      "title": "After the Bath",
+      "author": "Mary Cassatt",
+      "image": "https://openaccess-cdn.clevelandart.org/1920.379/1920.379_web.jpg",
+      "width": 900,
+      "height": 608,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "499d4f834592578a307b",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02239",
+      "title": "Super Mario World 2: Yoshi's Island \"Facing Fears\"",
+      "image": "https://ocremix.org/files/images/games/snes/1/super-mario-world-2-yoshis-island-snes-title-81325.png",
+      "author": "Insert Rupee"
+    },
+    {
+      "id": "f6f8d2c338fb9a5959ce",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02238",
+      "title": "Final Fantasy IV \"Path of Deception\"",
+      "image": "https://ocremix.org/files/images/games/snes/1/final-fantasy-iv-snes-title-80962.png",
+      "author": "bLiNd"
+    },
+    {
+      "id": "c835fd211eec0177f61c",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02237",
+      "title": "Mega Man 9 \"Showdown\"",
+      "image": "https://ocremix.org/files/images/games/wii/1/mega-man-9-wii-title-58307.gif",
+      "author": "WillRock"
+    },
+    {
+      "id": "99cea2a602388f7803f1",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02236",
+      "title": "Pokémon Red Version \"Out of the Palace\"",
+      "image": "https://ocremix.org/files/images/games/gb/8/pokemon-red-version-gb-title-81012.png",
+      "author": "The Key to Progression"
+    }
+  ]
+}
