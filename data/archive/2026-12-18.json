@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-18",
+  "cover": "702fd518d67a77cb9b65",
+  "items": [
+    {
+      "id": "702fd518d67a77cb9b65",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_051.jpg",
+      "title": "Ryzom environmental concept art 051",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ryzom_environmental_concept_art_051.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "f745be76a14478bbe002",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_44.jpg",
+      "title": "Ryzom flora concept art 44",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Ryzom_flora_concept_art_44.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "09c5786ded741d8e4eb0",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02207",
+      "title": "Final Fantasy V \"Dragon Wings\"",
+      "image": "https://ocremix.org/files/images/games/snes/2/final-fantasy-v-snes-title-81126.png",
+      "author": "Archangel"
+    },
+    {
+      "id": "f8ae1a9e04ac34627956",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02209",
+      "title": "Mega Man 7 \"Slash Claw\"",
+      "image": "https://ocremix.org/files/images/games/snes/0/mega-man-7-snes-title-1587.gif",
+      "author": "Joshua Morse"
+    },
+    {
+      "id": "48cfc149bace513ccf42",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02208",
+      "title": "Mega Man 2 \"Air Shooter\"",
+      "image": "https://ocremix.org/files/images/games/nes/2/mega-man-2-nes-title-635.gif",
+      "author": "Joshua Morse"
+    },
+    {
+      "id": "b16cf29fd05e57a01b4e",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02205",
+      "title": "VVVVVV \"Clubbed Baby VVVVVVeal\"",
+      "image": "https://ocremix.org/files/images/games/win/4/vvvvvv-win-title-59609.jpg",
+      "author": "Danny Baranowsky"
+    }
+  ]
+}
