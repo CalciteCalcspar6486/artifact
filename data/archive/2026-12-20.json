@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-20",
+  "cover": "dd0a5a14ea5a1d7f3dbd",
+  "items": [
+    {
+      "id": "dd0a5a14ea5a1d7f3dbd",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_050.jpg",
+      "title": "Ryzom environmental concept art 050",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Ryzom_environmental_concept_art_050.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "d9c5b87e61dd2c61f65e",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_41.jpg",
+      "title": "Ryzom flora concept art 41",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Ryzom_flora_concept_art_41.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "b8fcdb9fab28781907af",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02142",
+      "title": "The Legend of Zelda: Link's Awakening \"Full Moon Cello\"",
+      "image": "https://ocremix.org/files/images/games/gb/8/legend-of-zelda-links-awakening-gb-title-81127.png",
+      "author": "Theophany"
+    },
+    {
+      "id": "849ed8e28d6efc94a3da",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02148",
+      "title": "Mega Man & Bass \"Treasure Hunter\"",
+      "image": "https://ocremix.org/files/images/games/gba/7/mega-man-and-bass-gba-title-77563.png",
+      "author": "WillRock"
+    },
+    {
+      "id": "f1515c60edd67d9bbd83",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02143",
+      "title": "The Legend of Zelda: Link's Awakening \"Climb My Mountain, This High\"",
+      "image": "https://ocremix.org/files/images/games/gb/8/legend-of-zelda-links-awakening-gb-title-81127.png",
+      "author": "Ben Briggs"
+    },
+    {
+      "id": "7d3c47b36a730d137721",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02147",
+      "title": "Mega Man \"Light's Out\"",
+      "image": "https://ocremix.org/files/images/games/nes/1/mega-man-nes-title-708.gif",
+      "author": "Game Over"
+    }
+  ]
+}
