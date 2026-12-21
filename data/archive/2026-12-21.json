@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-21",
+  "cover": "cc3c5fb393988a97244a",
+  "items": [
+    {
+      "id": "cc3c5fb393988a97244a",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_054.jpg",
+      "title": "Ryzom environmental concept art 054",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Ryzom_environmental_concept_art_054.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "2a601ee84dbafb0cef3d",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_51.jpg",
+      "title": "Ryzom flora concept art 51",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Ryzom_flora_concept_art_51.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "608e261d99e68f6fb54e",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02116",
+      "title": "The Legend of Zelda: Oracle of Ages \"Eyes in the Deep\"",
+      "image": "https://ocremix.org/files/images/games/gbc/6/legend-of-zelda-oracle-of-ages-gbc-title-73638.png",
+      "author": "Lemonectric, prophetik music"
+    },
+    {
+      "id": "3b0225971c75a3844b81",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02115",
+      "title": "Super Mario Bros. 2 \"Melancholy Dreams\"",
+      "image": "https://ocremix.org/files/images/games/nes/7/super-mario-bros-2-nes-title-73666.png",
+      "author": "Vurez"
+    },
+    {
+      "id": "112945b981dbbabd89b5",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02113",
+      "title": "Touhou Koumakyou: The Embodiment of Scarlet Devil \"Devil's Advocate\"",
+      "image": "https://ocremix.org/files/images/games/win/5/touhou-koumakyou-the-embodiment-of-scarlet-devil-win-title-58211.jpg",
+      "author": "PrototypeRaptor"
+    },
+    {
+      "id": "de15e9809f346b0a477b",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02112",
+      "title": "Shantae: Risky's Revenge \"Baal Bhaagna\"",
+      "image": "https://ocremix.org/files/images/games/nds/1/shantae-riskys-revenge-nds-title-80193.png",
+      "author": "Jake Kaufman"
+    }
+  ]
+}
