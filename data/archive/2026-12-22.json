@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-22",
+  "cover": "3559e5a64a8d6f7d4dc9",
+  "items": [
+    {
+      "id": "3559e5a64a8d6f7d4dc9",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_058.jpg",
+      "title": "Ryzom environmental concept art 058",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ryzom_environmental_concept_art_058.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "22dc5d1df1b822ce7030",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_47.jpg",
+      "title": "Ryzom flora concept art 47",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Ryzom_flora_concept_art_47.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "e209efd719a88d236076",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR05100",
+      "title": "Tunic \"Prélude au soir d'un renardeau\"",
+      "image": "https://ocremix.org/files/images/games/win/1/tunic-win-title-80843.jpg",
+      "author": "Laura Platt"
+    },
+    {
+      "id": "a5d60c5a91335ed158ba",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02088",
+      "title": "Metal Gear Solid 2: Sons of Liberty \"Solid Snake's Cigarette Break\"",
+      "image": "https://ocremix.org/files/images/games/ps2/0/metal-gear-solid-2-sons-of-liberty-ps2-title-74074.jpg",
+      "author": "Alexander Bornstein"
+    },
+    {
+      "id": "5dbb06f750b4727e4d33",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR05102",
+      "title": "Solstice: The Quest for the Staff of Demnos \"Danza del Sol\"",
+      "image": "https://ocremix.org/files/images/games/nes/2/solstice-the-quest-for-the-staff-of-demnos-nes-title-81500.png",
+      "author": "TheManPF, Zach Chapman"
+    },
+    {
+      "id": "582bf08a5557f5aca221",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR05101",
+      "title": "Solstice: The Quest for the Staff of Demnos \"Timnado\"",
+      "image": "https://ocremix.org/files/images/games/nes/2/solstice-the-quest-for-the-staff-of-demnos-nes-title-81500.png",
+      "author": "Fishy"
+    }
+  ]
+}
