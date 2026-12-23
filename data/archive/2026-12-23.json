@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-23",
+  "cover": "bb8cb23474776e61caa1",
+  "items": [
+    {
+      "id": "bb8cb23474776e61caa1",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_055.jpg",
+      "title": "Ryzom environmental concept art 055",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ryzom_environmental_concept_art_055.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "cf32d0e3b597131c5800",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_52.jpg",
+      "title": "Ryzom flora concept art 52",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Ryzom_flora_concept_art_52.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "6a6257569b51892dc2cb",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02061",
+      "title": "Seiken Densetsu 3 \"Aurora Borealis\"",
+      "image": "https://ocremix.org/files/images/games/snes/9/seiken-densetsu-3-snes-title-1568.gif",
+      "author": "Rozovian"
+    },
+    {
+      "id": "f30e64709eb5ed67f287",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02058",
+      "title": "The Legend of Zelda: A Link to the Past \"Magic Fountain\"",
+      "image": "https://ocremix.org/files/images/games/snes/6/legend-of-zelda-a-link-to-the-past-snes-title-81125.png",
+      "author": "Nixdorux"
+    },
+    {
+      "id": "622be7b66117d05bfb88",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR05103",
+      "title": "The Legend of Zelda: Twilight Princess \"Cybernetic Tears\"",
+      "image": "https://ocremix.org/files/images/games/wii/5/legend-of-zelda-twilight-princess-wii-title-81338.png",
+      "author": "Noisebringer"
+    },
+    {
+      "id": "8e75096f71e8d14275d0",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR05099",
+      "title": "Ninja Gaiden III: The Ancient Ship of Doom \"Shuraba\"",
+      "image": "https://ocremix.org/files/images/games/nes/9/ninja-gaiden-iii-the-ancient-ship-of-doom-nes-title-81499.png",
+      "author": "Cavollini"
+    }
+  ]
+}
