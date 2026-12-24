@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-24",
+  "cover": "10e729150fd0499596e9",
+  "items": [
+    {
+      "id": "10e729150fd0499596e9",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_052.jpg",
+      "title": "Ryzom environmental concept art 052",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Ryzom_environmental_concept_art_052.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "e48583f0e8ede1d30f8b",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_55.jpg",
+      "title": "Ryzom flora concept art 55",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Ryzom_flora_concept_art_55.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "9d6ef4c4b5048ed54165",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02031",
+      "title": "Super Mario Bros. \"The 2-2 Blues\"",
+      "image": "https://ocremix.org/files/images/games/nes/6/super-mario-bros-nes-title-81106.png",
+      "author": "brentalfloss"
+    },
+    {
+      "id": "c5c3d2190104c1150710",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02030",
+      "title": "Donkey Kong Country 2: Diddy's Kong Quest \"Brambles Open Minds Like Bubbles\"",
+      "image": "https://ocremix.org/files/images/games/snes/8/donkey-kong-country-2-diddys-kong-quest-snes-title-81293.png",
+      "author": "Ross Kmet"
+    },
+    {
+      "id": "534a21c5940dc7b27789",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR05104",
+      "title": "Kirby's Epic Yarn \"Winter Snow, Christmas Glow\"",
+      "image": "https://ocremix.org/files/images/games/wii/3/kirbys-epic-yarn-wii-title-80046.png",
+      "author": "Argle"
+    },
+    {
+      "id": "012eb1e35724e6195e53",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02032",
+      "title": "Super Mario Kart \"Funky Mario Circuit (Radio Edit)\"",
+      "image": "https://ocremix.org/files/images/games/snes/9/super-mario-kart-snes-title-73943.png",
+      "author": "The OneUps"
+    }
+  ]
+}
