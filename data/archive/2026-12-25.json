@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-25",
+  "cover": "4d0ce18e2fbd04aa09bc",
+  "items": [
+    {
+      "id": "f5765aea729999a06bd6",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_060.jpg",
+      "title": "Ryzom environmental concept art 060",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ryzom_environmental_concept_art_060.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "04b2cdc9509f3d803b2b",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1975.95",
+      "title": "Scholar Watching the Waterfall",
+      "author": "Luo Ping",
+      "image": "https://openaccess-cdn.clevelandart.org/1975.95/1975.95_web.jpg",
+      "width": 419,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "1c36b2368b490d09a56d",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_50.jpg",
+      "title": "Ryzom flora concept art 50",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ryzom_flora_concept_art_50.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "4d0ce18e2fbd04aa09bc",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1967.63",
+      "title": "Low Waterfall in a Wooded Landscape with a Dead Beech Tree",
+      "author": "Jacob van Ruisdael",
+      "image": "https://openaccess-cdn.clevelandart.org/1967.63/1967.63_web.jpg",
+      "width": 1184,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "8f00da101ed3be1e32a2",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1982.40",
+      "title": "The Waterfall of Marmore at Terni",
+      "author": "Philipp Hackert",
+      "image": "https://openaccess-cdn.clevelandart.org/1982.40/1982.40_web.jpg",
+      "width": 689,
+      "height": 900,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "6f4873fb60fca4ce7bf2",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02001",
+      "title": "Donkey Kong Country 2: Diddy's Kong Quest \"Sturm und Kong\"",
+      "image": "https://ocremix.org/files/images/games/snes/8/donkey-kong-country-2-diddys-kong-quest-snes-title-81293.png",
+      "author": "djpretzel"
+    },
+    {
+      "id": "071df3e0c427b3296692",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01998",
+      "title": "Sonic the Hedgehog 2 \"Atmosphere\"",
+      "image": "https://ocremix.org/files/images/games/gen/3/sonic-the-hedgehog-2-gen-title-80977.png",
+      "author": "halc"
+    },
+    {
+      "id": "69f1f2dedb0460f81f6c",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01996",
+      "title": "Dark Cloud 2 \"Before Everything Happened\"",
+      "image": "https://ocremix.org/files/images/games/ps2/2/dark-cloud-2-ps2-title-74018.jpg",
+      "author": "Flexstyle"
+    },
+    {
+      "id": "2e095be99230c6514d2a",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR02002",
+      "title": "Donkey Kong Country 2: Diddy's Kong Quest \"Beneath the Canopy\"",
+      "image": "https://ocremix.org/files/images/games/snes/8/donkey-kong-country-2-diddys-kong-quest-snes-title-81293.png",
+      "author": "Fishy"
+    }
+  ]
+}
