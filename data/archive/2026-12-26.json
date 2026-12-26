@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-26",
+  "cover": "35918c32cbf8161b9a9d",
+  "items": [
+    {
+      "id": "35918c32cbf8161b9a9d",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_061.jpg",
+      "title": "Ryzom environmental concept art 061",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Ryzom_environmental_concept_art_061.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "fb5dcf6e8663715cd8c8",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_54.jpg",
+      "title": "Ryzom flora concept art 54",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Ryzom_flora_concept_art_54.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "4b956d9f1b723c82802a",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR05106",
+      "title": "Banjo-Kazooie \"Railroad Boy\"",
+      "image": "https://ocremix.org/files/images/games/n64/6/banjo-kazooie-n64-title-81107.png",
+      "author": "Michael Hudak"
+    },
+    {
+      "id": "19eb4dec12edba5cd907",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01974",
+      "title": "Phoenix Wright: Ace Attorney \"Trance Turnabout!\"",
+      "image": "https://ocremix.org/files/images/games/nds/3/phoenix-wright-ace-attorney-nds-title-81139.png",
+      "author": "DigiE"
+    },
+    {
+      "id": "707c11bc749ab5e761ad",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01972",
+      "title": "Xenogears \"My Child\"",
+      "image": "https://ocremix.org/files/images/games/ps1/0/xenogears-ps1-title-748.jpg",
+      "author": "Abadoss, DragonAvenger, Nutritious"
+    },
+    {
+      "id": "283ca277861e09116a8b",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR05107",
+      "title": "Super Metroid \"Red and Green\"",
+      "image": "https://ocremix.org/files/images/games/snes/4/super-metroid-snes-title-80976.png",
+      "author": "Argle"
+    }
+  ]
+}
