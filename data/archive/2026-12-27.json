@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-27",
+  "cover": "fd59206421fb90be442b",
+  "items": [
+    {
+      "id": "fd59206421fb90be442b",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_063.jpg",
+      "title": "Ryzom environmental concept art 063",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Ryzom_environmental_concept_art_063.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "84be1f12fd7bdb730536",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_49.jpg",
+      "title": "Ryzom flora concept art 49",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Ryzom_flora_concept_art_49.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "47b7f09a6fb0e01e74c7",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01944",
+      "title": "Super Mario Galaxy \"Meteorites and Rabbits\"",
+      "image": "https://ocremix.org/files/images/games/wii/1/super-mario-galaxy-wii-title-57380.jpg",
+      "author": "jmr"
+    },
+    {
+      "id": "2cb964420ded022719fe",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01943",
+      "title": "Final Fantasy VI \"Behind Enemy Lines\"",
+      "image": "https://ocremix.org/files/images/games/snes/6/final-fantasy-vi-snes-title-77586.png",
+      "author": "Nutritious"
+    },
+    {
+      "id": "e9261c66307bf514727e",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01942",
+      "title": "Super Mario Bros. \"Bros with Dix\"",
+      "image": "https://ocremix.org/files/images/games/nes/6/super-mario-bros-nes-title-81106.png",
+      "author": "Nase"
+    },
+    {
+      "id": "de3c970527145233d3b1",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01941",
+      "title": "Banjo-Kazooie \"Wallachian Prince\"",
+      "image": "https://ocremix.org/files/images/games/n64/6/banjo-kazooie-n64-title-81107.png",
+      "author": "OceansAndrew"
+    }
+  ]
+}
