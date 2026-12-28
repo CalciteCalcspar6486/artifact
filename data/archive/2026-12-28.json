@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-28",
+  "cover": "62224b6add8385addd5a",
+  "items": [
+    {
+      "id": "62224b6add8385addd5a",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_064.jpg",
+      "title": "Ryzom environmental concept art 064",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Ryzom_environmental_concept_art_064.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "7ae8c3ddfe7a1a21653d",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_48.jpg",
+      "title": "Ryzom flora concept art 48",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ryzom_flora_concept_art_48.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "9a56e5b78e6d4e623e76",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01915",
+      "title": "Kirby 64: The Crystal Shards \"Dark Matter\"",
+      "image": "https://ocremix.org/files/images/games/n64/7/kirby-64-the-crystal-shards-n64-title-31603.gif",
+      "author": "PrototypeRaptor"
+    },
+    {
+      "id": "81b36c53f4c70eb834ce",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01914",
+      "title": "Deus Ex \"Siren Synapse\"",
+      "image": "https://ocremix.org/files/images/games/win/4/deus-ex-win-title-77033.jpg",
+      "author": "Alexander Brandon, Big Giant Circles"
+    },
+    {
+      "id": "dd486fd8607fa1dd6c34",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01912",
+      "title": "The Legend of Zelda: A Link to the Past \"Ghost Grove\"",
+      "image": "https://ocremix.org/files/images/games/snes/6/legend-of-zelda-a-link-to-the-past-snes-title-81125.png",
+      "author": "Platonist"
+    },
+    {
+      "id": "70fb60d975e8dc6e48d9",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01911",
+      "title": "Final Fantasy IV \"Step into the Light\"",
+      "image": "https://ocremix.org/files/images/games/snes/1/final-fantasy-iv-snes-title-80962.png",
+      "author": "Nutritious"
+    }
+  ]
+}
