@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-29",
+  "cover": "82d0acc81617a6e20556",
+  "items": [
+    {
+      "id": "82d0acc81617a6e20556",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_056.jpg",
+      "title": "Ryzom environmental concept art 056",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ryzom_environmental_concept_art_056.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "10b2bd11fbb2465346b6",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_53.jpg",
+      "title": "Ryzom flora concept art 53",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Ryzom_flora_concept_art_53.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "d9704be036a1473b0ba0",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01883",
+      "title": "Hitman: Codename 47 \"Contract Cleaner\"",
+      "image": "https://ocremix.org/files/images/games/win/5/hitman-codename-47-win-title-81241.png",
+      "author": "Sonicade"
+    },
+    {
+      "id": "78f224d241adf9d03af2",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01884",
+      "title": "Command & Conquer: Red Alert \"Hell March to the Apocalypse\"",
+      "image": "https://ocremix.org/files/images/games/win/5/command-and-conquer-red-alert-win-title-77030.png",
+      "author": "Prince uf Darkness"
+    },
+    {
+      "id": "1fc9b4aef385303cefd3",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01881",
+      "title": "Final Fantasy IV \"A Savior Ascends\"",
+      "image": "https://ocremix.org/files/images/games/snes/1/final-fantasy-iv-snes-title-80962.png",
+      "author": "Vampire Hunter Dan"
+    },
+    {
+      "id": "b34981d8e388e7c3bb7f",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01880",
+      "title": "Final Fantasy IV \"Somewhere to Hide\"",
+      "image": "https://ocremix.org/files/images/games/snes/1/final-fantasy-iv-snes-title-80962.png",
+      "author": "Hy Bound, Loka LaFevre"
+    }
+  ]
+}
