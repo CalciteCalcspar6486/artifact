@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-30",
+  "cover": "3edbb866a9cc74a7bcf7",
+  "items": [
+    {
+      "id": "3edbb866a9cc74a7bcf7",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_049.jpg",
+      "title": "Ryzom environmental concept art 049",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ryzom_environmental_concept_art_049.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "34bc26d83cbd033ce953",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_6.jpg",
+      "title": "Ryzom flora concept art 6",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Ryzom_flora_concept_art_6.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "4d188bef30efc2916103",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01852",
+      "title": "Ecco: The Tides of Time \"The World's Smallest Giant\"",
+      "image": "https://ocremix.org/files/images/games/scd/2/ecco-the-tides-of-time-scd-title-73952.jpg",
+      "author": "Mattias Häggström Gerdt"
+    },
+    {
+      "id": "7bd2d01973dc4ff0082f",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01855",
+      "title": "Mega Man 2 \"The Wily Malfunction\"",
+      "image": "https://ocremix.org/files/images/games/nes/2/mega-man-2-nes-title-635.gif",
+      "author": "Mazedude"
+    },
+    {
+      "id": "a2d2080458292d19160a",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01854",
+      "title": "Rygar \"Don't Mess with Rygar\"",
+      "image": "https://ocremix.org/files/images/games/nes/0/rygar-nes-title-58029.gif",
+      "author": "Musicalman"
+    },
+    {
+      "id": "3291af36a5972f6b66b3",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01851",
+      "title": "Final Fantasy VIII \"Devotion & Deception\"",
+      "image": "https://ocremix.org/files/images/games/ps1/3/final-fantasy-viii-ps1-title-77584.png",
+      "author": "Derek Oren, Jeremy Robson"
+    }
+  ]
+}
