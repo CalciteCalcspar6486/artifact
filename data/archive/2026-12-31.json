@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-31",
+  "cover": "b699c2261e736ae58e35",
+  "items": [
+    {
+      "id": "b699c2261e736ae58e35",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_062.jpg",
+      "title": "Ryzom environmental concept art 062",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Ryzom_environmental_concept_art_062.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "2ca1667d4faef1b9d222",
+      "kind": "other",
+      "source": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1940.1086",
+      "title": "Nocturne:  Palaces",
+      "author": "James McNeill Whistler",
+      "image": "https://openaccess-cdn.clevelandart.org/1940.1086/1940.1086_web.jpg",
+      "width": 600,
+      "height": 893,
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "40b77dafa630e6da534e",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_61.jpg",
+      "title": "Ryzom flora concept art 61",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Ryzom_flora_concept_art_61.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "5a339ea46fa0e822881a",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01823",
+      "title": "Gun.Smoke \"Space Cowboy\"",
+      "image": "https://ocremix.org/files/images/games/nes/3/gunsmoke-nes-title-58045.jpg",
+      "author": "ilp0"
+    },
+    {
+      "id": "9412a7cb81457626eb27",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01822",
+      "title": "Donkey Kong Country \"Flying with the Funk\"",
+      "image": "https://ocremix.org/files/images/games/snes/7/donkey-kong-country-snes-title-1609.gif",
+      "author": "Tweex"
+    },
+    {
+      "id": "8d1d61f633d52e0fdd52",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01820",
+      "title": "Super Metroid \"In Your Prime\"",
+      "image": "https://ocremix.org/files/images/games/snes/4/super-metroid-snes-title-80976.png",
+      "author": "Big Giant Circles"
+    },
+    {
+      "id": "f400351a57a25a247e9d",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR05105",
+      "title": "Donkey Kong Country \"Ice Cave Chant Returns\"",
+      "image": "https://ocremix.org/files/images/games/snes/7/donkey-kong-country-snes-title-1609.gif",
+      "author": "Peach"
+    }
+  ]
+}
