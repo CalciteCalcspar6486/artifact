@@ -1,0 +1,64 @@
+{
+  "date": "2027-01-02",
+  "cover": "06a7baa5d75155c6a676",
+  "items": [
+    {
+      "id": "06a7baa5d75155c6a676",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_environmental_concept_art_057.jpg",
+      "title": "Ryzom environmental concept art 057",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ryzom_environmental_concept_art_057.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "d61140ea9a3124c87160",
+      "kind": "game",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzom_flora_concept_art_62.jpg",
+      "title": "Ryzom flora concept art 62",
+      "author": "Ryzom",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Ryzom_flora_concept_art_62.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "f8bc724e6c503417a62c",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01763",
+      "title": "Sonic the Hedgehog 2 \"Forbidden Memory (of a Forgotten Dream)\"",
+      "image": "https://ocremix.org/files/images/games/gen/3/sonic-the-hedgehog-2-gen-title-80977.png",
+      "author": "Random Hero"
+    },
+    {
+      "id": "d4dae67fd9a99112a248",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01767",
+      "title": "Star Fox \"Barrel Roll\"",
+      "image": "https://ocremix.org/files/images/games/snes/8/star-fox-snes-title-81374.png",
+      "author": "PrototypeRaptor"
+    },
+    {
+      "id": "8e571f92275036576aa9",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01765",
+      "title": "Crusader of Centy \"Daily Training\"",
+      "image": "https://ocremix.org/files/images/games/gen/2/crusader-of-centy-gen-title-74023.jpg",
+      "author": "Scaredsim"
+    },
+    {
+      "id": "813822b847eb84224b0c",
+      "kind": "music",
+      "source": "OC ReMix",
+      "url": "https://ocremix.org/remix/OCR01761",
+      "title": "Perfect Dark \"Clandestine\"",
+      "image": "https://ocremix.org/files/images/games/n64/2/perfect-dark-n64-title-31546.gif",
+      "author": "Krispy"
+    }
+  ]
+}
